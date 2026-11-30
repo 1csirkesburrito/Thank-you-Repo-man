@@ -1,9 +1,11 @@
 body {
     margin: 0;
 }
+html{scroll-behavior: smooth}
 
 header {
     height: 100px;
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,7 +40,7 @@ figure {
 
     img {
         max-width: 500px;
-        max-height: ;
+        max-height:500px ;
     }
 }
 
