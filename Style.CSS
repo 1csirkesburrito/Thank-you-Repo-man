@@ -1,11 +1,14 @@
 body {
     margin: 0;
 }
-html{scroll-behavior: smooth}
+
+html {
+    scroll-behavior: smooth
+}
 
 header {
     height: 100px;
-    width: 97,5%;
+    width: 97, 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -40,7 +43,7 @@ figure {
 
     img {
         max-width: 500px;
-        max-height:500px ;
+        max-height: 500px;
     }
 }
 
@@ -64,12 +67,24 @@ main {
     }
 }
 
-@media ( max-width: 1024px ) {
 
-#termekek {grid-template-columns: repeat(2,1fr);}
+
+@media (max-width: 1200px) {
+    main {
+        flex-direction: column;
+    }
 }
 
-@media ( max-width: 768px) {
+@media (max-width: 1024px) {
 
-    #termekek {grid-template-columns: repeat(1fr);}
+    #termekek {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    #termekek {
+        grid-template-columns: repeat(1fr);
+    }
 }
